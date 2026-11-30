@@ -3136,3 +3136,76 @@ Why use both asymmetric and symmetric instead of asymmetric the whole way: it co
 **## What I mixed up**
 
 - A formal change management process prevents confusion, downtime, and mistakes. Offboarding should answer what happens to the hardware and data, and account info should be deactivated. A playbook gives step-by-step procedures for an event and is often integrated with a SOAR platform.
+
+## Security Considerations
+
+**## Regulations**
+
+- Regulations are often mandated. Security processes are usually a foundational consideration, and may include logging, data storage and protection, and retention.
+- **SOX (Sarbanes-Oxley Act):** the Public Company Accounting Reform and Investor Protection Act of 2002.
+- **HIPAA (Health Insurance Portability and Accountability Act):** extensive healthcare standards for the storage, use, and transmission of health care info.
+
+**## Legal responsibilities**
+
+- The security team is often tasked with legal responsibilities, like reporting illegal activities and holding data required for legal proceedings.
+- **Security breach notifications** are a legal requirement in many jurisdictions.
+- Cloud computing can make this challenging, because data moves between jurisdictions without human involvement.
+
+**## Industry**
+
+- The industry may require specific security considerations, since every market is a bit different.
+- **Electrical power / public utilities:** need isolated and protected system controls.
+- **Medical:** needs data encryption and protection.
+
+**## Geography**
+
+- **Local / regional:** city and government records, and uptime and availability of end-user services.
+- **National:** federal government and national defense, multi-state organizations, and state secrets remaining secrets.
+- **Global:** large multinational companies, global finance markets, and legal concerns that vary widely.
+
+**## What I mixed up**
+
+- SOX is the Public Company Accounting Reform and Investor Protection Act, and HIPAA covers the storage, use, and transmission of health care info. Cloud computing makes breach notification harder because data moves between jurisdictions without human involvement, so the legal requirements vary.
+- Local scope covers city and government records, national covers the federal government and national defense, and global covers large multinational companies. Utilities need isolated, protected system controls, and medical needs data encryption and protection.
+
+## Data Roles and Responsibilities
+
+**## What it is**
+
+- High-level data relationships look at organizational responsibilities, not always technical ones.
+
+**## Data owner**
+
+- Accountable for specific data, often a senior officer.
+- Examples: the VP of sales owns the customer relationship data, and the treasurer owns the financial info.
+
+**## Data controller vs data processor**
+
+- **Data controller:** manages the purposes and means by which personal data is processed.
+- **Data processor:** processes data on behalf of the data controller, and is often a third party or a different group.
+- **Payroll example:** the payroll department is the controller, since it defines payroll amounts and timeframes. The payroll company is the processor, since it processes payroll and stores employee info.
+
+**## Data custodian / steward**
+
+- Responsible for data accuracy, privacy, and security, and works directly with the data.
+
+**## What I mixed up**
+
+- The data owner is accountable for specific data, the controller manages the purposes and means of processing personal data, the processor processes it on the controller's behalf, and the custodian is responsible for data accuracy, privacy, and security.
+
+## Risk Management
+
+**## Risk identification**
+
+- Involves the concept of uncertainty (see my note below). An important part of an organization, and part of risk management.
+
+**## Types of risk assessment**
+
+- Not all risks require constant evaluation. Some are one-time, like a company acquisition or a new equipment installation.
+- Other assessments are an ongoing process, with continuous assessments.
+- **Ad hoc:** done for one specific purpose. Example: the CEO comes back from a conference and wants to know if the organization is protected from a specific attack. Typically a committee is created and the risk assessment proceeds. Once it's presented and concluded, the committee disbands because it's no longer needed.
+- **Recurring:** the evaluation happens at standard intervals. It's typically internal, and can be mandated.
+
+**## What I mixed up**
+
+- An ad hoc assessment is done for one specific purpose, and its committee disbands once the results are presented. A recurring assessment happens at standard intervals, is typically internal, and can be mandated. One-time risks include things like a company acquisition or a new equipment installation.
