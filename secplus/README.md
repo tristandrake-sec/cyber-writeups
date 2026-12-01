@@ -3209,3 +3209,66 @@ Why use both asymmetric and symmetric instead of asymmetric the whole way: it co
 **## What I mixed up**
 
 - An ad hoc assessment is done for one specific purpose, and its committee disbands once the results are presented. A recurring assessment happens at standard intervals, is typically internal, and can be mandated. One-time risks include things like a company acquisition or a new equipment installation.
+
+## Risk Analysis
+
+**## Qualitative risk analysis**
+
+- Identifies significant risk factors and asks for opinions about their significance.
+
+**## Quantitative risk analysis**
+
+- Can be done with the **ARO (annualized rate of occurrence)**, which is how likely it is to hit.
+- **AV (asset value):** the value of the asset to the organization. Can include the cost of the asset, the effect on company sales, and potential regulatory fines.
+- **EF (exposure factor):** the percentage of the value lost due to an incident.
+- **SLE (single loss expectancy):** the monetary loss if a single event occurs. Calculated as **AV x EF**.
+- **ALE (annualized loss expectancy):** calculated as **ARO x SLE**.
+
+**## Business impact**
+
+- The impact can be more than monetary. It can involve **life** (the most important), **property** (risks to buildings and assets), **safety**, and **finance**.
+
+**## Likelihood vs probability**
+
+- Likelihood is qualitative, and risk probability is a quantitative measurement of risk. Both are often considered similar in scope.
+
+**## Risk appetite and tolerance**
+
+- **Risk appetite:** a broad description of the risk-taking deemed acceptable.
+- **Risk appetite posture:** a qualitative description of readiness to take a risk.
+- **Risk tolerance:** an acceptable variance from the risk appetite, usually larger.
+
+**## Risk tools**
+
+- **Risk register:** identifies and documents the risk associated with each step, and helps monitor the results.
+- **Key risk indicators:** identify risks that could impact the organization.
+- **Risk owners:** manage the risks.
+- **Risk threshold:** the cost of mitigation at least equal to the value gained by mitigation.
+
+## Risk Management Strategies
+
+**## The strategies**
+
+- **Transfer:** moving the risk to another party, like purchasing cybersecurity insurance.
+- **Accept:** taking the risk. This is the most common.
+    - **Accept with exemption:** when a security policy can't be followed. May be based on available security controls, size of the organization, or total assets.
+    - **Accept with exception:** can be caused when internal security policies are not applied.
+- **Avoid:** when you don't perform any risk management and don't participate.
+- **Mitigate:** decreasing the risk level. You may want to invest in security systems like a firewall.
+
+**## Risk reporting**
+
+- A formal document that identifies risks and contains detailed info on them. Usually created for senior management.
+
+## Business Impact Analysis
+
+**## Recovery objectives**
+
+- **RTO (recovery time objective):** how long it takes to get up and running.
+- **RPO (recovery point objective):** a point in time when you are up and running.
+
+**## Reliability measures**
+
+- **MTTR (mean time to repair):** the average time to fix an issue. Includes the time spent diagnosing the problem.
+- **MTBF (mean time between failures):** the time between outages. Can be used for a prediction or calculation based on historical performance.
+- Calculated as total uptime divided by the number of breakdowns.
