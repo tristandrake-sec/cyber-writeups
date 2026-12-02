@@ -3272,3 +3272,71 @@ Why use both asymmetric and symmetric instead of asymmetric the whole way: it co
 - **MTTR (mean time to repair):** the average time to fix an issue. Includes the time spent diagnosing the problem.
 - **MTBF (mean time between failures):** the time between outages. Can be used for a prediction or calculation based on historical performance.
 - Calculated as total uptime divided by the number of breakdowns.
+
+## Third Party Risk Assessment
+
+**## What it is**
+
+- It's good to perform a risk analysis of third-party providers, like for payroll, and to use contracts for a clear understanding.
+
+**## Penetration testing**
+
+- A pentest simulates an attack. It's similar to vulnerability scanning, and it's often a compliance mandate. It can be a regular pentest done by the third party.
+- **Rules of engagement:** an important document that defines the purpose and scope, so everyone is aware of the test parameters. It includes the type of testing and the schedule, plus rules like IP address ranges and emergency contacts.
+
+**## Audits**
+
+- **Right to audit clauses:** common when working with business partners and third-party providers. Audits are essential in contracts to ensure their security is up to date.
+- **Evidence of internal audits:** evaluates the effectiveness of security controls. May be required for compliance, checks security controls and processes, and is performed at a reasonable frequency.
+- **Independent assessments:** essential. You bring in a smart person or team to evaluate security and provide recommendations.
+
+**## Supply chain analysis**
+
+- Describes the system involved in creating a product: organizations, people, activities, and resources.
+
+**## Vendor selection and monitoring**
+
+- **Vendor selection** involves **due diligence**, which checks a company out before doing business. It's important to maintain a business relationship, but there may be a conflict of interest.
+- **Vendor monitoring:** ongoing management of the vendor relationship. Reviews should happen on a regular basis.
+- Different vendors may be checked for different indicators, like quantitative and qualitative.
+- **Questionnaires:** an important part of due diligence and ongoing vendor monitoring. They involve security-related questions, like storage and usage methods.
+
+**## What I mixed up**
+
+- A right to audit clause in a contract lets me check that a third party's security is up to date. Rules of engagement define the purpose and scope and include the type of testing, the schedule, and rules like IP address ranges and emergency contacts. Due diligence checks a company out before doing business.
+- Vendor selection happens before there's a relationship, and vendor monitoring is the ongoing management of it. Questionnaires appear in both: they screen the vendor's security practices before signing and re-check them on a regular basis afterward.
+
+## Agreement Types
+
+**## SLA (service level agreement)**
+
+- States the minimum terms for service providers. Example: a contract with an internet provider to ensure as little downtime as possible.
+
+**## MOU (memorandum of understanding)**
+
+- Includes general contents, a broad overview of how the parties will work together.
+
+**## MOA (memorandum of agreement)**
+
+- The next step above an MOU. Both sides agree to objectives, but it's not a contract.
+
+**## MSA (master service agreement)**
+
+- A legal contract and agreement of terms. A broad framework that covers later transactions.
+
+**## Work order (WO) / SOW (statement of work)**
+
+- A specific list of items to be completed. Used in conjunction with an MSA.
+
+**## NDA (non-disclosure agreement)**
+
+- A confidentiality agreement between parties that protects confidential info. A formal contract, and it may be unilateral, bilateral, or multilateral.
+
+**## BPA (business partners agreement)**
+
+- A financial contract. May describe decision making, and helps prepare for contingencies.
+
+**## What I mixed up**
+
+- An MSA is a broad framework for later transactions, a WO/SOW lists specific items to be completed (used with an MSA), and an SLA states the minimum service terms. An MOU is a broad overview of how parties will work together, and an MOA is the next step up, where both sides agree to objectives but it's not a contract.
+- A unilateral NDA has one party sharing confidential info, a bilateral NDA has both parties sharing and protecting it, and a multilateral NDA has three or more parties.
