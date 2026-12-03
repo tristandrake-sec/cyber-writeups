@@ -3340,3 +3340,63 @@ Why use both asymmetric and symmetric instead of asymmetric the whole way: it co
 
 - An MSA is a broad framework for later transactions, a WO/SOW lists specific items to be completed (used with an MSA), and an SLA states the minimum service terms. An MOU is a broad overview of how parties will work together, and an MOA is the next step up, where both sides agree to objectives but it's not a contract.
 - A unilateral NDA has one party sharing confidential info, a bilateral NDA has both parties sharing and protecting it, and a multilateral NDA has three or more parties.
+
+## Compliance
+
+**## What it is**
+
+- Compliance is the process of meeting the standards of laws, practices, policies, and regulations.
+- It contains a healthy catalog of rules, but it comes with penalties, even up to incarceration, and may be local or international.
+
+**## Compliance reporting**
+
+- **Internal:** people who monitor and report on the organization's compliance efforts. Large corporations have a **CCO (Chief Compliance Officer)**.
+- **External:** documentation required by external or industry regulators.
+
+**## Regulatory compliance examples**
+
+- **SOX (Sarbanes-Oxley Act)**
+- **HIPAA (Health Insurance Portability and Accountability Act)**
+- **GLBA (Gramm-Leach-Bliley Act of 1999)**
+
+**## Consequences of non-compliance**
+
+- **Reputational damage:** can happen if you fall out of compliance, like getting hacked.
+- **Loss of license:** which causes significant economic sanctions.
+- **Contractual impacts:** which may breach the contract.
+
+**## Compliance monitoring**
+
+- Ensures compliance in day-to-day operations. It involves **due diligence and due care**, and **attestation and acknowledgment**.
+- Monitoring also involves internal and external parties, and may need third-party interaction. Companies also look to automate this process.
+
+**## What I mixed up**
+
+- SOX is the Public Company Accounting Reform and Investor Protection Act, HIPAA covers health care info, and GLBA covers financial institutions' customer data. A CCO is a Chief Compliance Officer.
+- Internal compliance reporting is my own team monitoring and reporting on compliance efforts. External reporting is documentation required by external or industry regulators.
+- Compliance monitoring involves two pairs: due diligence and due care, and attestation and acknowledgment.
+
+## Privacy
+
+**## Privacy legal implications**
+
+- A constantly evolving set of guidelines. It starts at the local/regional level, then moves to national, then global.
+
+**## GDPR (General Data Protection Regulation)**
+
+- A European Union regulation. It protects data like name, address, photo, email address, bank details, etc.
+- It controls the export of personal data and puts it back into the hands of the **data subjects**.
+- **Data subject:** any info relating to an identified or identifiable natural person. It includes everyone, and has laws and regulations.
+
+**## Data responsibilities**
+
+- The data owner, the data controller, and the data processor. Example: the payroll controller and processor.
+
+**## Data inventory**
+
+- Covers all the managed data: owner, update frequency, and format.
+- May be used internally (like by IT security) or externally by the public.
+
+**## What I mixed up**
+
+- GDPR is an EU regulation that protects personal data (name, address, photo, email address, bank details), controls its export, and puts it back in the hands of the data subjects. A data inventory covers owner, update frequency, and format.
