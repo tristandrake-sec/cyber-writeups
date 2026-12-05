@@ -3400,3 +3400,64 @@ Why use both asymmetric and symmetric instead of asymmetric the whole way: it co
 **## What I mixed up**
 
 - GDPR is an EU regulation that protects personal data (name, address, photo, email address, bank details), controls its export, and puts it back in the hands of the data subjects. A data inventory covers owner, update frequency, and format.
+
+## Audits and Assessments
+
+### Cybersecurity Audit
+
+- Examines the IT infrastructure, software, and devices
+- Checks for effectiveness of policies and procedures
+- Finds vulnerabilities before attackers do
+- Can be performed internally or by a third party
+
+### Attestation
+
+- Provides an opinion of truth or accuracy of a company's security positioning
+- An auditor will attest to a company's cybersecurity posture
+
+### Internal Audits
+
+- Answer questions about compliance
+- May have an audit committee who oversees risk management activities
+- Start with a self assessment, where the organization performs their own checks
+
+### Third Party Audits
+
+- Have regulatory compliance and examinations
+- Examinations view records, compile reports, and gather additional details
+- Provide an assessment
+
+## Penetration Testing
+
+### Physical Penetration Testing
+
+- Key, as you could modify the boot process, boot from other media, or modify or replace OS files
+- Tests physical security, like entering without a key
+
+### Pentesting Perspectives
+
+- **Offensive (red team):** attack systems and look for vulnerabilities
+- **Defensive (blue team):** identify attacks in real time and prevent any unauthorized access
+- **Integrated:** a combination of the two, and the best option. It can identify and patch exploitable systems and services
+
+### Working Knowledge
+
+- **Known environment:** full disclosure
+- **Partially known environment:** a mix of known/unknown, which focuses on specific systems or apps
+- **Unknown environment:** the pentester knows nothing about the systems under attack
+
+### Reconnaissance
+
+- Process used by the attacker to gather a digital footprint and understand the security posture
+- Goals: minimize the attack area and create a network map
+
+#### Passive Reconnaissance
+
+- Gathers info from open sources
+- May need you to find info via social media, corporate websites, online forums, social engineering, dumpster diving, or business organizations
+
+#### Active Reconnaissance
+
+- Much more direct
+- Visible in network traffic or logs
+- Examples: ping or port scan, DNS query, OS scans/fingerprinting, service scans
