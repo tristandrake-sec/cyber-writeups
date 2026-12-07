@@ -3461,3 +3461,76 @@ Why use both asymmetric and symmetric instead of asymmetric the whole way: it co
 - Much more direct
 - Visible in network traffic or logs
 - Examples: ping or port scan, DNS query, OS scans/fingerprinting, service scans
+
+## Security Awareness
+
+### Phishing Campaigns
+
+- Can be made by your company or a third party
+- Automated, and sends data to a central database that sees who clicks on the phishing email
+- Done to test and help employees detect a phishing attempt, like looking at grammar errors, domain/email inconsistencies, and unusual attachments
+
+### Anomalous Behavior Recognition
+
+- Looks at risky behavior, like modifying host files, replacing a core OS file, and uploading sensitive files
+- **Unexpected behavior:** like logon from another country
+- **Unintentional behavior:** like typing the wrong domain name
+
+### Reporting and Monitoring
+
+- Essential, and needs to be automated
+- Looks at phishing click rates, password management adoption, MFA use, and password use
+- **Initial:** looks for security training
+- **Recurring:** looks for the value of long term monitoring
+
+### Development
+
+- Done by the security awareness team
+- Determines roles for training, monitoring, and policy creation
+- Establishes a minimum awareness level
+- Integrates compliance mandates
+- Defines metrics
+
+### Execution
+
+- Creation of training materials
+- Document success measurements
+- Identify stakeholders
+- Deploy the training materials
+- Track user training efforts
+
+## User Training
+
+### User Guidance and Training
+
+- Policy/handbooks document all security requirements
+- Situational awareness: users should be looking for threats, including physical
+
+### Insider Threat
+
+- Difficult to identify
+- Add multiple approvals for critical processes
+- Monitor files and systems as much as possible
+
+### Password Management
+
+- Should have standard requirements
+
+### Removable Media and Cables
+
+- USB devices can contain malware and be malicious
+
+### Social Engineering
+
+- Extensive, and requires ongoing training, as the attackers are very good
+
+### Operational Security
+
+- Needs to have a view from the attacker's perspective
+- Users need to identify sensitive data
+
+### Hybrid/Remote Work
+
+- Brings unusual security risks
+- Security policies for VPN access are essential
+
